@@ -1,0 +1,38 @@
+### Health Check
+GET http://localhost:5000/
+
+### Create User
+POST http://localhost:5000/users
+Content-Type: application/json
+
+{
+  "name": "alice",
+  "password": "secret123"
+}
+
+### Get All Users
+GET http://localhost:5000/users
+
+### Get User by ID
+GET http://localhost:5000/user/1
+
+### Login
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+  "name": "alice",
+  "password": "secret123"
+}
+
+### Update User
+PUT http://localhost:5000/user/1
+Content-Type: application/json
+
+{
+  "name": "alice_updated",
+  "password": "newpass"
+}
+
+### Delete User
+DELETE http://localhost:5000/user/1
